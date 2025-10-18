@@ -1,4 +1,3 @@
-# titanic-kaggle-project[README.md](https://github.com/user-attachments/files/22987022/README.md)
 # 🚢 Titanic Survival Prediction
 
 ## 📊 Project Overview
